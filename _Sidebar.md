@@ -3,7 +3,7 @@
   * [[React]]
   * [[Redux]]
 * **Backend Resources**
-  * [[APS.NET Core]]
+  * [[ASP.NET Core]]
 * **Database Resources**
   * [[MySQL]]
   * [[Firebase]]
