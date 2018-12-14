@@ -1,14 +1,14 @@
 # Introduction
-We plan to create a ASP.NET Core API as our backend.
-[What is an API?](https://youtu.be/s7wmiS2mSXY)
+Our backend will be built with an ASP.NET Core API. [What is an API?](https://www.youtube.com/watch?v=s7wmiS2mSXY)
 
-I found this video very helpful in understanding how a Core API works. [15 min Simple API Example](https://www.youtube.com/watch?v=J_MEscBWJY)
+I found this 15 min video helpful in understanding [How to build a simple ASP.NET Core API](https://www.youtube.com/watch?v=J_MEscBWJYI) and finally understand the concept.
 
 ## Resources For Learning
-- Interactive, fun, and easy introduction into React (highly recommend you start here): https://scrimba.com/playlist/p7P5Hd
-- Pluralsight Path for deeper knowledge. Courses from Beginner-Intermediate-Advanced: https://app.pluralsight.com/library/courses/aspdotnet-core-react-building-website/table-of-contents
-
+- [Building Your First API with ASP.NET Core](https://scrimba.com/playlist/p7P5Hd)
+- [Using ASP.NET Core to Build Single-page Applications](https://app.pluralsight.com/library/courses/aspnet-core-build-single-page-applications/table-of-contents) (React is a Single-page Application framework or SPA)
+- For Understanding how React will use our API. Recommend you skip to [**Making REST API Calls from React to ASP.NET Core.**](https://app.pluralsight.com/library/courses/aspdotnet-core-react-building-website/table-of-contents)
+The intro modules focus more on how to setup React with ASP.NET Core so not necessary to watch.
 
 ## Architecture Design
-How will our api work?
+How will our front end work?
 Coming Soon.
