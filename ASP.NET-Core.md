@@ -1,6 +1,5 @@
 # {Introduction}
 We plan to create a ASP.NET Core API as our backend.
-
 [What is an API?](https://youtu.be/s7wmiS2mSXY)
 
 I found this video very helpful in understanding how a Core API works. [15 min Simple API Example](https://www.youtube.com/watch?v=J_MEscBWJY)
