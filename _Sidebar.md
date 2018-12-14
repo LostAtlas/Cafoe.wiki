@@ -9,5 +9,6 @@
   * [[General Data]]
   * [[MySQL]]
   * [[Firebase]]
-* **Miscellaneous Tools**
+* **Miscellaneous**
   * [[Free Student Dev Stuff]]
+  * [[Tools]]
