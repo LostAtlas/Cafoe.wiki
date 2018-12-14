@@ -1,1 +1,1 @@
-[Postman | API Development Environment](https://www.getpostman.com/): Will be extremely useful when we dive into API implementation and testing.
+[Postman the API Development Environment](https://www.getpostman.com/): Will be extremely useful when we dive into API implementation and testing.
