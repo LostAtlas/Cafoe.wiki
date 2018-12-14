@@ -10,5 +10,5 @@ I found this 15 min video helpful in understanding [How to build a simple ASP.NE
 The intro modules focus more on how to setup React with ASP.NET Core so not necessary to watch.
 
 ## Architecture Design
-How will our front end work?
+How will our back end work?
 Coming Soon.
