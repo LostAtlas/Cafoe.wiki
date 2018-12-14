@@ -5,7 +5,7 @@ I found this 15 min video helpful in understanding [How to build a simple ASP.NE
 
 ## Resources For Learning
 - Good place to start: [Building Your First API with ASP.NET Core](https://scrimba.com/playlist/p7P5Hd)
-
+-Also Good, Microsoft Tutorial. [Create a web API with ASP.NET Core MVC](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-2.2&tabs=visual-studio)
 - [Using ASP.NET Core to Build Single-page Applications](https://app.pluralsight.com/library/courses/aspnet-core-build-single-page-applications/table-of-contents) (React is a Single-page Application framework or SPA)
 
 - Intermediate [Implementing an API in ASP.NET Web API](https://app.pluralsight.com/library/courses/implementing-restful-aspdotnet-web-api/table-of-contents)
