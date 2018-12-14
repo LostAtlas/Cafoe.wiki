@@ -4,7 +4,7 @@ ReactJS basically is an open-source JavaScript library which is used **for build
 [Why use React? What are the features?](https://www.c-sharpcorner.com/article/what-and-why-reactjs/)
 
 ## Resources For Learning
-- Interactive, fun, and easy introduction. [Highly recommend you start here.](https://scrimba.com/playlist/p7P5Hd) Prereqs: Basic HTML & CSS, + JavaScript (ES6 especially).
+- [Learn React for Free Intro (Start Here).](https://scrimba.com/playlist/p7P5Hd) Prereqs: Basic HTML & CSS, + JavaScript (ES6 especially). Interactive, fun, and easy introduction. 
 - [Building a Website with React and ASP.NET Core.](https://app.pluralsight.com/library/courses/aspdotnet-core-react-building-website/table-of-contents) Recommend you skip to **Making REST API Calls from React to ASP.NET Core**
 as the intro modules focus more on how to setup React with ASP.NET Core so not necessary.
 - [Pluralsight Path for deeper knowledge.](https://app.pluralsight.com/paths/skill/react) 38 hours worth of Courses ranging from Beginner-Intermediate-Advanced: 
