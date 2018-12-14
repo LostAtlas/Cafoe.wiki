@@ -5,7 +5,7 @@
   * [[UI/UX/Designs]]
 * **Backend Resources**
   * [[ASP.NET Core]]
-* **Database Resources**
+* **Data & Hosting**
   * [[General Data]]
   * [[MySQL]]
   * [[Firebase]]
