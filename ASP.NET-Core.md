@@ -13,6 +13,9 @@ I found this 15 min video helpful in understanding [How to build a simple ASP.NE
 - For Understanding how React will use our API. Recommend you skip to [**Making REST API Calls from React to ASP.NET Core.**](https://app.pluralsight.com/library/courses/aspdotnet-core-react-building-website/table-of-contents)
 The intro modules focus more on how to setup React with ASP.NET Core so not necessary to watch.
 
+### Code Examples/Project Examples
+- [MovieCollection](https://github.com/degoeym/moviecollection): Simple Web app with React in the front end making rest calls to an ASP.NET Core API. Great ReadMe section.
+
 ## Architecture Design
 How will our back end work?
 Coming Soon.
