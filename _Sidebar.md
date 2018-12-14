@@ -6,5 +6,7 @@
 * **Backend Resources**
   * [[ASP.NET Core]]
 * **Database Resources**
+  * [[General Data]]
   * [[MySQL]]
   * [[Firebase]]
+* **Miscellaneous Tools**
