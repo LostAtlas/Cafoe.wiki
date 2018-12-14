@@ -1,0 +1,1 @@
+[GitHub Student Developer Pack](https://education.github.com/pack): Has options for cheap deployment and other misc. stuff.
