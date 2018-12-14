@@ -3,7 +3,7 @@
   * [[React]]
   * [[Redux]]
   * [[UI/UX/Designs]]
-* **Backend Resources**
+* **BackEnd Resources**
   * [[ASP.NET Core]]
 * **Data & Hosting**
   * [[General Data]]
