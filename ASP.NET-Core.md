@@ -6,7 +6,7 @@ I found this video very helpful in understanding how a Core API works. [15 min S
 
 ## Resources For Learning
 - Interactive, fun, and easy introduction into React (highly recommend you start here): https://scrimba.com/playlist/p7P5Hd
-- Pluralsight Path for deeper knowledge. Courses from Beginner-Intermediate-Advanced: https://app.pluralsight.com/paths/skill/react
+- Pluralsight Path for deeper knowledge. Courses from Beginner-Intermediate-Advanced: https://app.pluralsight.com/library/courses/aspdotnet-core-react-building-website/table-of-contents
 
 
 ## Architecture Design
