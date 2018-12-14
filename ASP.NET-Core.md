@@ -1,4 +1,4 @@
-# {Introduction}
+# Introduction
 We plan to create a ASP.NET Core API as our backend.
 [What is an API?](https://youtu.be/s7wmiS2mSXY)
 
