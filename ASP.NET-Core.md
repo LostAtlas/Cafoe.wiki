@@ -4,7 +4,7 @@ Our backend will be built with an ASP.NET Core API. [What is an API?](https://ww
 I found this 15 min video helpful in understanding [How to build a simple ASP.NET Core API](https://www.youtube.com/watch?v=J_MEscBWJYI) and finally understand the concept.
 
 ## Resources For Learning
-- Good place to start: [Building Your First API with ASP.NET Core](https://scrimba.com/playlist/p7P5Hd)
+- Good place to start: [Building Your First API with ASP.NET Core](https://app.pluralsight.com/library/courses/asp-dotnet-core-api-building-first/table-of-contents)
 
 - Official Microsoft Tutorial. [Create a web API with ASP.NET Core MVC](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-2.2&tabs=visual-studio)
 - [Using ASP.NET Core to Build Single-page Applications](https://app.pluralsight.com/library/courses/aspnet-core-build-single-page-applications/table-of-contents) (React is a Single-page Application framework or SPA)
