@@ -12,3 +12,5 @@
 * **Miscellaneous**
   * [[Free Student Dev Stuff]]
   * [[Tools]]
+  * [[Visual Studio Setup]]
+  * [[Visual Studio Code Setup]]
