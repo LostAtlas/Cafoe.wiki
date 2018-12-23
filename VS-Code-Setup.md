@@ -23,8 +23,11 @@ To close the server use command "Ctr + C" while in the terminal.
 #### 2. Run API Project  
 Required: You'll also need to install the [.Net Core SDK](https://dotnet.microsoft.com/download) if you plan to run the API Project.  
 - Right click the 2nd "LostAtlasCAH.API" Folder > Open in Terminal (so you should be in 'Cafoe\LostAtlasCAH.API\LostAtlasCAH.API' file structure).
-- run "dotnet run"
-- INCOMPLETE INSTRUCTIONS. When I run the http://localhost:5000 I'm getting "This localhost page can’t be found" error. Will fix later.
+- Currently the only way I know to get this to run in VSC is by going to the Startup.cs file and commenting out the UseHttpsRedirection() method. Save.
+![commentoutCode](https://i.imgur.com/7eNTObD.png)
+- In the terminal run "dotnet run"  
+- Redirect to URL: http://localhost:5000/api/values (or whatever we change this to in the specific controller you're looking for).  
+![api](https://i.imgur.com/hfVMuMJ.png)
 
 
 
