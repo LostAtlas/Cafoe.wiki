@@ -13,10 +13,10 @@ Your File Explorer should look similar.
 #### 2. Run React Project
 - Right click "LostAtlasCAH.React" > Open in Terminal  
 **Note: The rest of these instructions will be the same for the Visual Studio Code Instructions**  
-Run command run "npm install" to get the node_modules folder  
-Run command "node server.min.js"  
-Go to the browser and type in "localhost:3000". The react project should open in browser.  
-To close the server use command "Ctr + C" while in the terminal.  
+- Run command run "npm install" to get the node_modules folder  
+- Run command "node server.min.js"  
+- Go to the browser and type in "localhost:3000". The react project should open in browser.  
+- To close the server use command "Ctr + C" while in the terminal.  
 ![cmd](https://i.imgur.com/H5wE5HS.png)
 ![React](https://i.imgur.com/YIwOVD4.png)
 
