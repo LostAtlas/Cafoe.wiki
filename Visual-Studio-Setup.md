@@ -21,9 +21,9 @@ After you install open it by using shortcut "Ctrl+\\, Ctrl+\\"
 
 **Note: The rest of these instructions will be the same for the Visual Studio Code Instructions** 
 - Run React Project: In the terminal go into React project folder with command "cd LostAstlasCAH.React"   
-Run command run "npm install" to get the node_modules folder  
-Run command "node server.min.js"  
-Go to the browser and type in "localhost:3000". The react project should open in browser.  
-To close the server use command "Ctr + C" while in the terminal.  
+- Run command run "npm install" to get the node_modules folder  
+- Run command "node server.min.js"  
+- Go to the browser and type in "localhost:3000". The react project should open in browser.  
+- To close the server use command "Ctr + C" while in the terminal.  
 ![cmd](https://i.imgur.com/H5wE5HS.png)
 ![React](https://i.imgur.com/YIwOVD4.png)
